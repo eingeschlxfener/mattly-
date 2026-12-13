@@ -1,0 +1,36 @@
+MATTLY – Schach lernen und spielen
+=================================
+
+Online stellen
+1. Entpacke die ZIP auf deinem Computer oder direkt im Dateimanager deines Hosters.
+2. Lade den Inhalt in das gewünschte Webverzeichnis. index.html, style.css,
+   app.js, worker.js, assets/ und licenses/ müssen zusammenbleiben.
+3. Rufe deine Domain oder den gewählten Unterordner im Browser auf.
+
+Mattly läuft als statische Website. Du brauchst weder Node.js noch PHP, eine
+Datenbank oder einen API-Schlüssel. Auch in einem Unterordner funktionieren alle
+Pfade. Der Webserver sollte .js als JavaScript und .svg als image/svg+xml
+ausliefern. Für die Bots muss ein lokaler Web Worker erlaubt sein, sonst läuft
+die Berechnung direkt auf der Seite. Das kann kurz die Bedienung verzögern.
+
+Spielen und lernen
+Wähle einen Bot und deine Farbe. Tippe auf die Figur und ihr Zielfeld oder
+ziehe sie direkt. Für die Rochade ziehst du den König zwei Felder zur Seite.
+Die Elo-Zahlen dienen als grobe Orientierung und sind keine gemessenen Ratings.
+Über der Zugliste kannst du gespielte Züge als PGN-Datei herunterladen.
+
+Unter Lernen und Taktik öffnet die Liste alle Übungen. Der erste Tipp gibt dir
+einen Hinweis, der zweite zeigt den Zug. Die Tagesaufgabe wechselt jeden Tag
+und stammt aus den 24 Taktikaufgaben. Übungen zählen beim ersten Lösen für XP.
+Eine Tagesaufgabe gibt einmal pro Tag 25 XP. Je 100 XP steigst du ein Level auf.
+
+Speicherung
+Der Browser speichert Fortschritt, Einstellungen und eine laufende Partie
+lokal. Es gibt keine Anmeldung oder Synchronisierung zwischen Geräten.
+Beim Löschen der Websitedaten geht der lokale Fortschritt verloren.
+
+Technik und Lizenzen
+Schachregeln und Notation stammen aus chess.js. Die Bots verwenden eine
+eigene Zugsuche. Die Schriften Outfit und Nunito Sans, die Symbole von Lucide
+und chess.js sind lokal enthalten. Die Lizenztexte liegen in licenses/.
+Brett und Figuren wurden nach der bereitgestellten Bildvorlage gezeichnet.
